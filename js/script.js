@@ -5,7 +5,7 @@ const RESTAURANT = {
   phone: "+251 902 153 505",
   email: "",
   whatsapp: "251972104741",
-  telegram: "peton7",
+  telegram: "fre_w3yni",
   hours: "1:00 AM - 3:30 PM",
   websiteUrl: "https://devsmon21.github.io/Nahon/"
 };
