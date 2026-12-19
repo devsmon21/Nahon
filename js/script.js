@@ -7,7 +7,7 @@ const RESTAURANT = {
   whatsapp: "251972104741",
   telegram: "peton7",
   hours: "1:00 AM - 3:30 PM",
-  websiteUrl: ""
+  websiteUrl: "https://devsmon21.github.io/Nahon/"
 };
 
 const DEVELOPER = {
